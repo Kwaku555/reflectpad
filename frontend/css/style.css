@@ -190,7 +190,7 @@ h2 {
 }
 
 h3 {
-    font-size: var(--text-xxl);
+    font-size: var(--text-xl);
 }
 
 h4 {
@@ -350,6 +350,16 @@ ul {
 .feature-grid-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    row-gap: 15rem;
+    column-gap: 10rem;
+    align-items: center;
+    justify-items: center;
+}
+
+
+.feature-img-swap-order {
+    grid-row: 2/3;
+    grid-column: 1,2;
 }
 
 .features_main_heading {
@@ -362,7 +372,7 @@ ul {
 }
 
 .feature-img {
-    max-width: 400px;
+    max-width: 300px;
     width: 100%;
 }
 
