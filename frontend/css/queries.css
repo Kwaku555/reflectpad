@@ -1,0 +1,120 @@
+/* LG --SMALL LAPTOPS: 1024px - 1280px */
+
+@media (max-width : 72rem) {
+    /* 1152px / 16px = 72rem */ 
+    html {
+        /* 9px / 16px * 100 = 56.25% */
+        font-size: 56.25%;
+    }
+
+    .feature-grid-container {
+        column-gap: 2rem;
+    }
+
+
+}
+
+/* MD --TABLETS: 768px - 1024px */
+
+@media (max-width : 48rem) {
+    /* 768px / 16px = 48rem*/
+    
+    html {
+        /* 8px / 16px * 100 = 50% */
+        font-size: 50%;
+    }
+}
+
+/* SM -- PHONE IN LANDSCRAPE: 576px - 768px */
+
+@media (max-width : 39rem) {
+    /* 610px / 16px = 39rem */
+
+    html {
+        /* 7px / 16px * 100 = 43.75% */
+        font-size: 43.75%;
+    }
+    
+    .feature-grid-container {
+        row-gap: 5rem;
+    }
+
+    .cta-card {
+        padding: 4rem 8rem;
+    }
+
+    h1,h2,h3,h4 {
+        letter-spacing: -1px;
+    }
+}
+
+/* XS -- PHONE IN PORTRAIT: < 576px  */
+
+@media (max-width : 30rem) {
+    /* 480px / 16 = 30rem */
+
+    html {
+        /* 6px / 16px * 100 = 37.5% */
+        font-size: 37.5%;
+    }
+
+    .feature-grid-container {
+        grid-template-columns: 1fr;
+
+    }
+
+    .feature-img-swap-order {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .cta-card {
+        width: 90%;
+        padding: 3rem 2rem;
+    }
+
+    .hero-section {
+        height: auto;
+    }
+
+    .hero-heading-break {
+        display: none;
+    }
+
+    h1,h2,h3,h4 {
+        letter-spacing: 0;
+    }
+
+    .nav-links{
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        
+    }
+
+
+    .hamburger-icon {
+        display: block;
+        font-size: 5rem;
+        background-color: var(--white);
+        font-weight: var(--font-weight-bold);
+        padding: 0.8rem 1.8rem;
+        border-radius: 15%;
+        box-shadow: var(--BOX-SHADOW);
+        cursor: pointer;
+    }
+
+    /* || todo; removed btn properties when active */
+    .nav-links.active{
+        display: flex;
+        flex-direction: column;
+        padding: 2rem 0;
+        width: 100%;
+        padding: 2rem;
+        gap: 2rem;
+    }
+    
+
+}
