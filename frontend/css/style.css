@@ -113,8 +113,8 @@ ________________ COLOR PALETTE __________________
     --BOX-SHADOW : 0px 2px 4px rgba(0, 0, 0, .1), 0px 8px 16px rgba(0, 0, 0, .1);
 
     /* MECELLANEOUS */
-    /* update the value in the flexbox topic */
-    --nav-height: 300px; 
+    
+    --nav-height: 100px; 
 }
 
 
@@ -224,10 +224,14 @@ ul {
  
 }
 
-.navbar ul {
+.nav-links{
     display: flex;
     justify-content: space-evenly;
     gap: 2rem;
+}
+
+.hamburger-icon {
+    display: none;
 }
 
 
@@ -254,6 +258,7 @@ ul {
 
 .hero-paragraph {
     margin-bottom: 5rem;
+    text-align: center;
 }
 
 
