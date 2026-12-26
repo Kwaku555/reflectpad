@@ -94,6 +94,36 @@
         
     }
 
+    /* COMPONENT */
+
+    .nav-links .btn {
+        font-size: 2rem;
+        padding: 1rem 5rem;
+        border-radius: 0;
+        text-decoration: underline;
+    }
+
+    .nav-links .btn-primary:link, .nav-links .btn-primary:visited {
+        background-color: transparent;
+        border: none;
+        color: var(--primary-base);
+    }
+    
+    .nav-links .btn-primary:hover, .nav-links .btn-primary:active {
+        background-color: none;
+        border: none;
+    }
+
+    .nav-links .btn-primary-outline:link, .nav-links .btn-primary-outline:visited {
+        background-color: transparent;
+        border: none;
+    }
+
+    .nav-links .btn-primary-outline:hover, .nav-links .btn-primary-outline:active {
+        background-color: transparent;
+        border: none;
+    }
+
 
     .hamburger-icon {
         display: block;
@@ -104,16 +134,19 @@
         border-radius: 15%;
         box-shadow: var(--BOX-SHADOW);
         cursor: pointer;
+        
     }
 
-    /* || todo; removed btn properties when active */
+  
     .nav-links.active{
         display: flex;
         flex-direction: column;
-        padding: 2rem 0;
+        padding: 3rem 5rem;
+        align-items: center;
         width: 100%;
         padding: 2rem;
         gap: 2rem;
+        margin: 5rem 0;
     }
     
 
